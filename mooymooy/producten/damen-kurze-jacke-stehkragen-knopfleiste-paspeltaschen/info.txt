@@ -1,0 +1,4 @@
+#165 Imke
+Imke | Damen Kurze Jacke mit Stehkragen, Knopfleiste und Paspeltaschen
+handle: damen-kurze-jacke-stehkragen-knopfleiste-paspeltaschen
+beelden: gemini
