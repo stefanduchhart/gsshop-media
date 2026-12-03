@@ -1,0 +1,4 @@
+#164 Solveig
+Solveig | Damen Strickjacke mit Kapuze, Norwegermuster und Knopfleiste
+handle: damen-strickjacke-kapuze-norwegermuster-knopfleiste
+beelden: gemini
